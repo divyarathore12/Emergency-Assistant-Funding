@@ -1,0 +1,21 @@
+{
+  "name": "bonterra-emergency-assistance-mcp",
+  "version": "1.0.0",
+  "description": "Headless MCP server for nonprofit emergency assistance funding (Community Bridge take-home exercise).",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "setup:database": "node --env-file-if-exists=.env scripts/setupDatabase.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --env-file-if-exists=.env --test --test-concurrency=1 tests/*.test.js",
+    "demo": "node --env-file-if-exists=.env scripts/runDemo.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "pg": "8.23.1",
+    "zod": "4.6.7"
+  }
+}
